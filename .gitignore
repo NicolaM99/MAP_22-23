@@ -1,0 +1,17 @@
+# Maven / Java build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.settings/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
