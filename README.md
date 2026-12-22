@@ -1,6 +1,6 @@
 ![Jason Bird — Object-oriented Java text adventure](docs/assets/cover.png)
 
-# Jason Bird e il Teschio di Cristallo (`MAP_22-23`)
+# Java Text Adventure — Jason Bird e il Teschio di Cristallo
 
 Object-oriented Java text adventure with a Swing terminal UI, developed for the *Advanced Programming Methods* (*Metodi Avanzati di Programmazione*) course at the **University of Bari Aldo Moro** (Academic Year 2022–2023).
 
